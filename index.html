@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>蓬生麻中，不扶而直</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="page">
+
+    <!-- 左半边：中文临摹 -->
+
+    <section class="panel left-panel">
+
+      <p class="left-quote">
+        When a thought cannot be spoken,<br>
+        perhaps it can still be written.
+      </p>
+
+      <img
+        class="worksheet"
+        src="chinese-sheet.png"
+        alt="中文生字练习纸"
+      >
+
+      <!-- 用户写字的画布 -->
+
+      <canvas
+        id="leftCanvas"
+        class="writing-canvas"
+      ></canvas>
+
+      <!-- 逐渐从下向上增加的绿色 -->
+
+      <div
+        id="leftGreen"
+        class="green-cover left-green"
+      ></div>
+
+    </section>
+
+
+    <!-- 右半边：自由书写 -->
+
+    <section class="panel right-panel">
+
+      <!-- 英文书写练习纸参考图 -->
+
+      <img
+        class="english-sheet"
+        src="english-sheet.png"
+        alt="英文书写练习纸"
+      >
+
+      <!-- 逐渐减少的绿色 -->
+
+      <div
+        id="rightGreen"
+        class="green-cover right-green"
+      ></div>
+
+      <!-- 用户写字的画布 -->
+
+      <canvas
+        id="rightCanvas"
+        class="writing-canvas"
+      ></canvas>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #ffffff;
+}
+
+
+/* 整个网页 */
+
+.page {
+  display: flex;
+
+  width: 100vw;
+  height: 100vh;
+}
+
+
+/* 左右两边 */
+
+.panel {
+  position: relative;
+
+  width: 50%;
+  height: 100%;
+
+  overflow: hidden;
+}
+
+/* 左边 */
+
+.left-panel {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background: #ffffff;
+}
+
+.left-quote {
+  position: absolute;
+  z-index: 2;
+  top: 30px;
+  left: 23px;
+  margin: 0;
+  color: #087536;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.05;
+  text-align: center;
+}
+
+
+/* 生字练习纸 */
+
+.worksheet {
+  position: relative;
+
+  z-index: 1;
+
+  width: auto;
+  height: 88%;
+  max-width: 68%;
+
+  object-fit: contain;
+
+  pointer-events: none;
+}
+
+
+/* 右边 */
+
+.right-panel {
+  background: #ffffff;
+}
+
+.english-sheet {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 80%;
+  transform: translate(-50%, -50%);
+  object-fit: contain;
+  pointer-events: none;
+}
+
+
+/* 用户写字区域 */
+
+.writing-canvas {
+  position: absolute;
+
+  z-index: 4;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  cursor:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg transform='rotate(45 14 14)'%3E%3Crect x='11' y='3' width='6' height='17' rx='2' fill='%23f2c14e' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='11' y='3' width='6' height='4' rx='1.5' fill='%23d96b6b' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cpath d='M11 20h6l-3 6z' fill='%23f1d0a5' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cpath d='M13 24h2l-1 2z' fill='%232b2b2b'/%3E%3C/g%3E%3C/svg%3E")
+    5 23,
+    crosshair;
+
+  touch-action: none;
+}
+
+
+/* 绿色遮罩 */
+
+.green-cover {
+  position: absolute;
+
+  z-index: 3;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+
+  pointer-events: none;
+
+ background-color: #2f8050;
+
+  transition: height 0.7s ease;
+}
+
+
+/* 左边最开始没有绿色 */
+
+.left-green {
+  height: 0%;
+}
+
+
+/* 右边最开始完全被绿色覆盖 */
+
+.right-green {
+  height: 100%;
+}
